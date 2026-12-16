@@ -1,14 +1,12 @@
-<div align="center">🐧 Pengu IDE Pro
+# Pengu IDE Pro — Android IDE for Your Phone
 
-Your Android Development Studio. Reimagined for Mobile.
+**Pengu IDE Pro** is an Android IDE app for developing Android apps directly on your phone. Write Java, Kotlin, XML, C, and C++, manage Maven and local library dependencies, and build APK and AAB packages on-device with its Termux-based build engine—without needing a desktop computer.
 
-Code Anywhere. Build Locally. Create Without Limits.
+[Download the latest release](https://github.com/404sakib/PenguIDEPro/releases) · [Report a bug](https://github.com/404sakib/PenguIDEPro/issues) · [Request a feature](https://github.com/404sakib/PenguIDEPro/issues)
 
-A modern, mobile-first Integrated Development Environment designed to bring powerful Android application development directly to your smartphone. Write code, manage projects, integrate native libraries, and build Android applications without depending on a desktop computer.
+Configure the Termux build engine once inside the app; Pengu IDE Pro then automatically prepares it for subsequent builds. You can import standard Android Studio Gradle projects, build them on your phone, and open the projects in Android Studio.
 
-"Download Latest Version" (https://github.com/404sakib/PenguIDEPro/releases) · "Report a Bug" (https://github.com/404sakib/PenguIDEPro/issues) · "Request a Feature" (https://github.com/404sakib/PenguIDEPro/issues)
-
-</div>---
+---
 
 🚀 About Pengu IDE Pro
 
@@ -24,15 +22,17 @@ Our vision is simple: Make Android development accessible, portable, and product
 
 ✨ Core Features
 
-Feature| Description
-📝 Smart Code Editor| A streamlined coding experience with syntax highlighting, automatic indentation, and support for Java, XML, C, and C++.
-⚡ Offline Build Engine| Build Android applications locally on your device without relying on cloud build servers.
-📦 Dependency Management| Work with Maven dependencies and local AAR/JAR libraries.
-🛠️ Native Development| Support for Android NDK workflows and native C/C++ development.
-🤖 AI Coding Assistant| Get assistance with writing, understanding, debugging, and improving code.
-🔐 APK Signing| Sign application packages using custom JKS or Keystore files.
-📁 Project Management| Create, organize, import, and manage Android development projects.
-📱 Mobile-First Workflow| Develop and manage your projects directly from your Android device.
+| Feature | Description |
+| --- | --- |
+| 📝 Smart Code Editor | A streamlined coding experience with syntax highlighting, automatic indentation, and support for Java, Kotlin, XML, C, and C++. |
+| ⚡ Termux Build Engine | Configure the engine once in the app, then automatically prepare the on-device environment to build Android Gradle projects. |
+| 📦 APK and AAB Builds | Build Android application packages (APK) and Android App Bundles (AAB) on your device. |
+| 📦 Dependency Management | Work with Maven dependencies and local AAR/JAR libraries. |
+| 🛠️ Native Development | Support for Android NDK workflows and native C/C++ development. |
+| 🤖 AI Coding Assistant | Get assistance with writing, understanding, debugging, and improving code. |
+| 🔐 App Signing | Sign application packages using custom JKS or Keystore files. |
+| 📁 Project Management | Create, organize, import, and manage Android development projects, including standard Android Studio Gradle projects. |
+| 📱 Mobile-First Workflow | Develop and manage your projects directly from your Android device. |
 
 ---
 
@@ -40,11 +40,13 @@ Feature| Description
 
 Pengu IDE Pro is designed to support multiple languages used in Android development.
 
-Language| Purpose
-☕ Java| Android application logic
-🎨 XML| Layouts, resources, and configurations
-⚙️ C| Native development
-🚀 C++| Native Android development with NDK
+| Language | Purpose |
+| --- | --- |
+| ☕ Java | Android application logic |
+| 🟣 Kotlin | Android application logic |
+| 🎨 XML | Layouts, resources, and configurations |
+| ⚙️ C | Native development |
+| 🚀 C++ | Native Android development with NDK |
 
 ---
 
@@ -52,13 +54,15 @@ Language| Purpose
 
 Pengu IDE Pro brings multiple parts of the Android development workflow together.
 
-- Project Creation: Start new Android projects using available templates.
-- Source Code Editing: Organize and edit project source files.
+- Project Creation and Import: Start projects from available templates or import standard Android Studio Gradle projects.
+- Source Code Editing: Organize and edit Java, Kotlin, XML, C, and C++ project files.
 - Resource Management: Work with XML layouts, drawables, themes, and application resources.
 - Library Integration: Manage external dependencies and local libraries.
 - Native Integration: Work with JNI, C, C++, and NDK-based components.
-- Build Workflow: Compile and package Android applications locally.
+- Termux Build Setup: Configure the Termux-based build engine once in the app; the app automatically prepares the build environment for later builds.
+- Build Workflow: Build compatible Android Gradle projects locally and generate APK and AAB packages.
 - Application Signing: Prepare signed APKs using your own signing credentials.
+- Android Studio Compatibility: Import Android Studio projects into Pengu IDE Pro and open project files in Android Studio.
 
 ---
 
@@ -66,13 +70,17 @@ Pengu IDE Pro brings multiple parts of the Android development workflow together
 
 1. Download
 
-Visit the "GitHub Releases" (https://github.com/404sakib/PenguIDEPro/releases) page and download the latest available APK.
+Visit the [GitHub Releases](https://github.com/404sakib/PenguIDEPro/releases) page and download the latest available APK.
 
 2. Install
 
 Install Pengu IDE Pro on your compatible Android device. Allow installation from your chosen APK source if Android requests permission.
 
-3. Create a Project
+3. Configure the Build Engine
+
+Complete the one-time Termux build-engine setup from inside Pengu IDE Pro. The app automatically prepares the build environment for subsequent builds.
+
+4. Create or Import a Project
 
 Open Pengu IDE Pro and select an available project template, such as:
 
@@ -80,13 +88,15 @@ Open Pengu IDE Pro and select an available project template, such as:
 - AppCompat
 - C++ Native
 
-4. Start Coding
+You can also import a standard Android Studio Gradle project.
 
-Write your Java, XML, C, or C++ code and organize your project resources.
+5. Start Coding
 
-5. Build Your Application
+Write Java, Kotlin, XML, C, or C++ code and organize your project resources.
 
-Use the available build workflow to compile and package your Android application.
+6. Build Your Application
+
+Use the Termux-based build workflow to build the project and generate an APK or AAB. Projects use a standard Android Studio-compatible Gradle structure and can also be opened in Android Studio.
 
 ---
 
